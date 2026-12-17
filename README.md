@@ -11,7 +11,6 @@
 <h3 align="center"> Platform Engineer 🛠️</h3>
 
 <p align="center">
-  Building things with Python 🐍 | JS/TS 🖥️📱 | Cloud Infra ☁️
 </p>
 
 <p align="center">
